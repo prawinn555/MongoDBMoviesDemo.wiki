@@ -20,6 +20,9 @@ Welcome to the MongoDBMoviesDemo wiki!
 
 ## Access Database `db.js`
 
+* `MongoClient.connect(...)` allows us to access the server (returning `client`)
+* `client.db(<database_name>)` allows us to access the specific database.
+
 ```
 const url = require('url');
 const MongoClient = require('mongodb').MongoClient;
@@ -45,23 +48,18 @@ async function connectToDatabase() {
 module.exports = {connectToDatabase}
 ```
 
-Execute query (`movies.js`).
+## Execute query (`movies.js`).
+
+* `dbservice.connectToDatabase()` refers to the function of the previous code (`db.js`), returning the database connection object `db`.
+* `db.collection('movies').find(...)` lets us acccess the [Collection](https://mongodb.github.io/node-mongodb-native/3.6/api/Collection.html) object (similar to an SQL table), then apply a search criteria, returning a [Cursor](https://mongodb.github.io/node-mongodb-native/3.6/api/Cursor.html) object.
+*  `cursor.count()` lets us count the results.
+*  `cursor.sort(order).limit(limit).toArray()` lets us access all the sorted result, in a specified order, and in limited number.
+*  `await` allows us to write the code in a simple way (no callback functions).
 
 ```
 let findMovies = async (query) => {
       console.log('findMovies', query);
-      let cri = {};
-	  if(query.filter) { 
-		  cri = JSON.parse( utils.correctJson(query.filter) ) ; 
-	  }
-      let order = { year : -1};
-	  if(query.order) {
-		  order = JSON.parse( utils.correctJson(query.order) ) ; 
-	  }
-      if(typeof cri !== 'object') {
-	      cri = {};
-      }
-      processRegex(cri);
+      let cri =  ...
 	  let limit = query.limit? parseInt(query.limit) : 3;
 	  const db = await dbservice.connectToDatabase();
 	  const cursor = db.collection('movies').find(cri);
