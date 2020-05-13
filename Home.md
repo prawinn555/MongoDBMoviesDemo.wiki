@@ -2,11 +2,20 @@ Welcome to the MongoDBMoviesDemo wiki!
 
 🎞️ 📽️ 🎬 🎥 🎦
 
+# See also 👀
+* UI (ReactJS) Project : https://github.com/prawinn555/reactdemo/wiki
+* README   :  https://github.com/prawinn555/MongoDBMoviesDemo  
 
+# Architecture (classic)
 
-See also README 👀  :  https://github.com/prawinn555/MongoDBMoviesDemo  
+***
+<div style="width:500px" >
+🌐 Web Client  ↔️  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40" height="40" /> ReactDemo (Javascript app)  ↔️  
+<img src="http://icon-library.com/images/rest-api-icon/rest-api-icon-23.jpg" width="40" height="40" /> REST Service
+</div>
+***
 
-# Some features on VERCEL
+# Some deployment features on VERCEL
 
 ## VERCEL GIT integration
 
