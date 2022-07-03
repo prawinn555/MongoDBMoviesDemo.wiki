@@ -4,6 +4,8 @@ Welcome to the MongoDBMoviesDemo wiki!
 
 # See also 👀
 * UI (ReactJS) Project : https://github.com/prawinn555/reactdemo/wiki
+(Choose "Finding movies" demo).
+
 * README  (how to run, configure etc) :  https://github.com/prawinn555/MongoDBMoviesDemo  
 
 # Architecture (classic)
@@ -15,6 +17,16 @@ Welcome to the MongoDBMoviesDemo wiki!
 </div>
 
 ***
+
+
+# How to configure Database
+
+Documentation : https://www.mongodb.com/docs/atlas/connect-to-database-deployment/
+
+The screen to get the connection is here :+1: 
+![mongo_connect](https://user-images.githubusercontent.com/50048285/177046376-8e7e1951-c2f1-42c2-8ff7-c978e2ceceec.png)
+
+
 
 # Code explanation
 
