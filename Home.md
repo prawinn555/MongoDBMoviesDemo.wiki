@@ -27,6 +27,10 @@ The screen to get the connection is here :+1: (access by the 'Connect' button).
 
 ![mongo_connect](https://user-images.githubusercontent.com/50048285/177046376-8e7e1951-c2f1-42c2-8ff7-c978e2ceceec.png)
 
+Add you IP adresse with the network tap
+
+
+![image](https://user-images.githubusercontent.com/50048285/177046916-75a04566-dd4d-4ea0-8f22-aedca2c81fea.png)
 
 
 # Code explanation
