@@ -23,7 +23,8 @@ Welcome to the MongoDBMoviesDemo wiki!
 
 Documentation : https://www.mongodb.com/docs/atlas/connect-to-database-deployment/
 
-The screen to get the connection is here :+1: 
+The screen to get the connection is here :+1: (access by the 'Connect' button).
+
 ![mongo_connect](https://user-images.githubusercontent.com/50048285/177046376-8e7e1951-c2f1-42c2-8ff7-c978e2ceceec.png)
 
 
